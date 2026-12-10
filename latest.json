@@ -1,7 +1,7 @@
 {
-  "version": "2.23",
-  "installer_url": "https://github.com/NimbusMexico/Connext-Planning-GUI-Download/releases/download/v2.23/Connext_Planning_GUI.exe",
-  "sha256": "531976155174FD9F6D4815584BA2148EE046ACA1DD7DD53417C8D96457BE5C99",
-  "release_notes_url": "https://github.com/NimbusMexico/Connext-Planning-GUI-Download/releases/tag/v2.23",
-  "published_at": "2026-12-01T18:24:42Z"
+  "version": "2.24",
+  "installer_url": "https://github.com/NimbusMexico/Connext-Planning-GUI-Download/releases/download/v2.24/Connext_Planning_GUI.exe",
+  "sha256": "88C30C859BBD37F0CAEF87D013EE69E09B1D46988BBDA01E9FB46EBEEA2372BD",
+  "release_notes_url": "https://github.com/NimbusMexico/Connext-Planning-GUI-Download/releases/tag/v2.24",
+  "published_at": "2026-12-10T19:25:43Z"
 }
